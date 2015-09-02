@@ -1,4 +1,4 @@
-RoR-CMS is a CMS based on Ruby on Rails
+RubySauce is a CMS based on Ruby on Rails
 
 ## Features
 * Admin Page
